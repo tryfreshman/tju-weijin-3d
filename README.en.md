@@ -1,0 +1,51 @@
+# How I Rebuilt Tianjin University’s Weijin Road Campus with Astra
+
+[简体中文](README.md) · **English**　|　[Explore the campus](https://tryfreshman.github.io/tju-weijin-3d/)　·　[Download models](https://github.com/tryfreshman/tju-weijin-3d/releases/tag/v1.0.0)
+
+[![Oblique view of the entire campus and adjoining residential areas](preview/campus.jpg)](https://tryfreshman.github.io/tju-weijin-3d/)
+
+Start at the East Gate on Weijin Road and head west across Peiyang Square toward Jingye Lake. At the memorial pavilion, zoom in to see the two dragons carved into the stone medallion.
+
+## Three interactive scenes
+
+| Scene | Explore online | Offline file |
+| --- | --- | --- |
+| Campus map | [Search 120 places or start a tour](https://tryfreshman.github.io/tju-weijin-3d/) | [HTML](docs/index.html) |
+| East Gate | [See both sides, steps and crest](https://tryfreshman.github.io/tju-weijin-3d/east-gate.html) | [HTML](docs/east-gate.html) |
+| Peiyang University Memorial Pavilion | [Inspect the dragons and the motto tablet](https://tryfreshman.github.io/tju-weijin-3d/peiyang-pavilion.html) | [HTML](docs/peiyang-pavilion.html) |
+
+Use a recent version of Edge or Chrome with WebGL 2 enabled. Drag to orbit, right-drag to pan and scroll to zoom. Double-click a location on the map or paste a Chinese search term such as 东门 (East Gate), 双龙 (dragons), 九教 (Building 9) or 敬业湖 (Jingye Lake).
+
+**Offline use**　Follow an HTML link above and choose **Download raw file** on GitHub. Open the saved file in your browser. Each page includes its own model and textures.
+
+## A view from above
+
+North is up. From the East Gate on the right, follow Jingye Lake west along the main axis. Both panoramas include the adjacent residential areas and omit the fictional city backdrop.
+
+![North-up view of the campus](preview/plan.jpg)
+
+| [East Gate](https://tryfreshman.github.io/tju-weijin-3d/east-gate.html) | [Memorial pavilion](https://tryfreshman.github.io/tju-weijin-3d/peiyang-pavilion.html) |
+| --- | --- |
+| ![East Gate](preview/gate.jpg) | ![Pavilion](preview/pavilion.jpg) |
+| **Teaching Building 9** | **Jingye Lake** |
+| ![Building 9](preview/building-9.jpg) | ![Jingye Lake](preview/lake.jpg) |
+
+## Model downloads
+
+The full Blender scene contains 20 camera shots. The two landmarks are also available as separate, detailed models.
+
+| Model | Blender 4.5 | Exchange format |
+| --- | --- | --- |
+| Full campus | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/tju-weijin-campus.blend) | — |
+| East Gate | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/east-gate.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/east-gate.glb) |
+| Memorial pavilion | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/peiyang-pavilion.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/peiyang-pavilion.glb) |
+
+## Scope and credits
+
+Astra and I used Python to process 518 building footprints from OpenStreetMap and refined the façades using photographs. Several footprints may describe one building. Heights, rear façades, reliefs and connecting structures involve estimates or simplifications. This independent visualization is not a survey and should not be used for construction or precise navigation.
+
+- Geographic data and derived databases © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+- [Ceoatlas · 天津大学卫津路校区](https://commons.wikimedia.org/wiki/File:天津大学卫津路校区.jpg) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Xrdtj · 天津大学第九教学楼](https://commons.wikimedia.org/wiki/File:天津大学第九教学楼.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- Photo details were cropped, color-adjusted, traced or projected onto the model. Adapted textures retain their respective licenses. The standalone viewers use [Three.js](https://threejs.org/) under the MIT license.
+
