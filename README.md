@@ -1,6 +1,6 @@
 # 关于我用astra大人重建天大卫津路校区这件事儿
 
-**简体中文** · [English](README.en.md)　|　[进入三维校园](https://tryfreshman.github.io/tju-weijin-3d/)　·　[下载模型](https://github.com/tryfreshman/tju-weijin-3d/releases/tag/v1.0.0)
+**简体中文** · [English](README.en.md)　|　[进入三维校园](https://tryfreshman.github.io/tju-weijin-3d/)　·　[下载模型](https://github.com/tryfreshman/tju-weijin-3d/releases/tag/v1.0.1)
 
 [![卫津路校区全景，含西侧生活区及北侧宿舍](preview/campus.jpg)](https://tryfreshman.github.io/tju-weijin-3d/)
 
@@ -30,15 +30,21 @@
 | **第九教学楼** | **敬业湖** |
 | ![Building 9](preview/building-9.jpg) | ![Jingye Lake](preview/lake.jpg) |
 
+### [建筑学院 · 第 21 教学楼](https://tryfreshman.github.io/tju-weijin-3d/#21教·建筑学院)
+
+主入口朝东，面向敬业湖。打开上方链接，点「门厅」近看玻璃门和台阶，点「北向上」查看楼体、道路和湖岸的相对位置。楼位参照[校方地图](https://www.tju.edu.cn/tdgk/tdxq.htm)和[建筑轮廓](https://www.openstreetmap.org/way/925522417)，立面尺寸按照片估算。
+
+[![建筑学院东立面](preview/architecture.jpg)](https://tryfreshman.github.io/tju-weijin-3d/#21教·建筑学院)
+
 ## 模型下载
 
 全校 Blender 工程含 20 个相机镜头。两座地标另有独立精模，适合单独查看和编辑。
 
 | 模型 | Blender 4.5 | 通用三维格式 |
 | --- | --- | --- |
-| 卫津路校区 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/tju-weijin-campus.blend) | — |
-| 东门 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/east-gate.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/east-gate.glb) |
-| 北洋大学堂纪念碑亭 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/peiyang-pavilion.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.0/peiyang-pavilion.glb) |
+| 卫津路校区 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.1/tju-weijin-campus.blend) | — |
+| 东门 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.1/east-gate.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.1/east-gate.glb) |
+| 北洋大学堂纪念碑亭 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.1/peiyang-pavilion.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.1/peiyang-pavilion.glb) |
 
 ## 建模范围与署名
 
