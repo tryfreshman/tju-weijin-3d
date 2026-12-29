@@ -1,6 +1,6 @@
 # 关于我用astra大人重建天大卫津路校区这件事儿
 
-**简体中文** · [English](README.en.md)　|　[进入三维校园](https://tryfreshman.github.io/tju-weijin-3d/)　·　[下载模型](https://github.com/tryfreshman/tju-weijin-3d/releases/tag/v1.0.2)
+**简体中文** · [English](README.en.md)　|　[进入三维校园](https://tryfreshman.github.io/tju-weijin-3d/)　·　[下载模型](https://github.com/tryfreshman/tju-weijin-3d/releases/tag/v1.0.3)
 
 [![卫津路校区全景，含西侧生活区及北侧宿舍](preview/campus.jpg)](https://tryfreshman.github.io/tju-weijin-3d/)
 
@@ -42,16 +42,23 @@
 
 [![精仪学院 · 17 教](preview/jingyi.jpg)](https://tryfreshman.github.io/tju-weijin-3d/#jingyi)
 
+### [鹏翔学生公寓](https://tryfreshman.github.io/tju-weijin-3d/#pengxiang)
+
+从东侧石牌进院，右手边是浅黄色的[三斋](https://tryfreshman.github.io/tju-weijin-3d/#pengxiang3)，左侧能看到四斋的六层北翼。搜索「鹏翔」可切换 12 个视角，近看转角阳台、空调机位和四五斋间的连廊。楼层和院内外观参考[北洋维基及天大团委航拍](https://wiki.tjubot.cn/dorm/dorm-pengxiang)，南侧立面参考[北方网临湖照片](http://news.enorth.com.cn/system/2005/10/01/001131931.shtml)。楼高、连廊标高和部分门厅细节为估算。
+
+[![鹏翔学生公寓](preview/pengxiang.jpg)](https://tryfreshman.github.io/tju-weijin-3d/#pengxiang)
+
 ## 模型下载
 
-全校 Blender 工程含 21 个相机镜头。三座地标另有独立精模，适合单独查看和编辑。
+全校 Blender 工程含 21 个相机镜头。另有四组独立精模，适合单独查看和编辑。
 
 | 模型 | Blender 4.5 | 通用三维格式 |
 | --- | --- | --- |
-| 卫津路校区 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/tju-weijin-campus.blend) | — |
-| 精仪学院 · 17 教 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/jingyi-17.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/jingyi-17.glb) |
-| 东门 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/east-gate.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/east-gate.glb) |
-| 北洋大学堂纪念碑亭 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/peiyang-pavilion.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/peiyang-pavilion.glb) |
+| 卫津路校区 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/tju-weijin-campus.blend) | — |
+| 鹏翔学生公寓 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/pengxiang.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/pengxiang.glb) |
+| 精仪学院 · 17 教 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/jingyi-17.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/jingyi-17.glb) |
+| 东门 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/east-gate.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/east-gate.glb) |
+| 北洋大学堂纪念碑亭 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/peiyang-pavilion.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/peiyang-pavilion.glb) |
 
 ## 建模范围与署名
 

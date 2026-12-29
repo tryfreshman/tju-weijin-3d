@@ -1,6 +1,6 @@
 # How I Rebuilt Tianjin University’s Weijin Road Campus with Astra
 
-[简体中文](README.md) · **English**　|　[Explore the campus](https://tryfreshman.github.io/tju-weijin-3d/)　·　[Download models](https://github.com/tryfreshman/tju-weijin-3d/releases/tag/v1.0.2)
+[简体中文](README.md) · **English**　|　[Explore the campus](https://tryfreshman.github.io/tju-weijin-3d/)　·　[Download models](https://github.com/tryfreshman/tju-weijin-3d/releases/tag/v1.0.3)
 
 [![Oblique view of the entire campus and adjoining residential areas](preview/campus.jpg)](https://tryfreshman.github.io/tju-weijin-3d/)
 
@@ -42,16 +42,23 @@ The [school](https://jyxy.tju.edu.cn/en/) lists Building 17 as its address. The 
 
 [![Building 17](preview/jingyi.jpg)](https://tryfreshman.github.io/tju-weijin-3d/#jingyi)
 
+### [Pengxiang residences](https://tryfreshman.github.io/tju-weijin-3d/#pengxiang)
+
+Explore the five halls from twelve viewpoints, including [Hall 3](https://tryfreshman.github.io/tju-weijin-3d/#pengxiang3) and its glazed corner, the eastern entrance and the elevated link between Halls 4 and 5. The two western halls each have a six-storey south wing and a twelve-storey north block. See [floor counts and courtyard photographs](https://wiki.tjubot.cn/dorm/dorm-pengxiang) and the [lakeside view](http://news.enorth.com.cn/system/2005/10/01/001131931.shtml). Heights, entrance details, roof structures and the link elevation are estimates.
+
+[![Pengxiang residences](preview/pengxiang.jpg)](https://tryfreshman.github.io/tju-weijin-3d/#pengxiang)
+
 ## Model downloads
 
-The full Blender scene contains 21 camera shots. The three landmarks are also available as separate, detailed models.
+The full Blender scene contains 21 camera shots. Four detailed models are also available separately.
 
 | Model | Blender 4.5 | Exchange format |
 | --- | --- | --- |
-| Full campus | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/tju-weijin-campus.blend) | — |
-| Building 17 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/jingyi-17.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/jingyi-17.glb) |
-| East Gate | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/east-gate.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/east-gate.glb) |
-| Memorial pavilion | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/peiyang-pavilion.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.2/peiyang-pavilion.glb) |
+| Full campus | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/tju-weijin-campus.blend) | — |
+| Pengxiang residences | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/pengxiang.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/pengxiang.glb) |
+| Building 17 | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/jingyi-17.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/jingyi-17.glb) |
+| East Gate | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/east-gate.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/east-gate.glb) |
+| Memorial pavilion | [BLEND](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/peiyang-pavilion.blend) | [GLB](https://github.com/tryfreshman/tju-weijin-3d/releases/download/v1.0.3/peiyang-pavilion.glb) |
 
 ## Scope and credits
 
